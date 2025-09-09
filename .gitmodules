@@ -1,0 +1,18 @@
+[submodule "dropbear_gazebo"]
+	path = dropbear_gazebo
+	url = https://github.com/Hyperspawn/dropbear_gazebo.git
+[submodule "dropbear_urdf"]
+	path = dropbear_urdf
+	url = https://github.com/Hyperspawn/dropbear_urdf.git
+[submodule "dropbear_rviz"]
+	path = dropbear_rviz
+	url = https://github.com/Hyperspawn/dropbear_rviz.git
+[submodule "dropbear_mjcf"]
+	path = dropbear_mjcf
+	url = https://github.com/Hyperspawn/dropbear_mjcf.git
+[submodule "dropbear_isaac"]
+	path = dropbear_isaac
+	url = https://github.com/Hyperspawn/dropbear_isaac.git
+[submodule "dropbear_rl"]
+	path = dropbear_rl
+	url = https://github.com/Hyperspawn/dropbear_rl.git
