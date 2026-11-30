@@ -7,6 +7,20 @@
 
 This is a meta repository that contains all the Dropbear simulation components as git submodules.
 
+## Pick your simulator
+
+| I want to… | Use | Dropbear v2 model |
+|---|---|---|
+| train whole-body control (the full robot: 27 closed loops, motor twin) | Isaac Lab: [dropbear-wbc](https://github.com/Hyperspawn/dropbear-wbc) | the plant USD (`python tools/fetch_assets.py`) |
+| simulate quickly on any machine | MuJoCo: [dropbear_mjcf](https://github.com/Hyperspawn/dropbear_mjcf) | `serial/scene_v2.xml` |
+| use ROS 2, a URDF tool or another simulator | [dropbear_urdf](https://github.com/Hyperspawn/dropbear_urdf) | `serial/dropbear_v2.urdf` |
+| see the robot with joint sliders | RViz: [dropbear_rviz](https://github.com/Hyperspawn/dropbear_rviz) | the URDF |
+| run it in Gazebo with ros2_control | [dropbear_gazebo](https://github.com/Hyperspawn/dropbear_gazebo), [dropbear_ros](https://github.com/Hyperspawn/dropbear_ros) | the URDF |
+| reproduce the 2025 work | [dropbear_isaac](https://github.com/Hyperspawn/dropbear_isaac), [dropbear_rl](https://github.com/Hyperspawn/dropbear_rl), [hyperspawn_isaacstack](https://github.com/Hyperspawn/hyperspawn_isaacstack) | v1 |
+
+The serial MuJoCo and URDF models collapse the closed loops into 22 joints and carry each version's motors (v1, v1.1,
+v2); the Isaac Lab plant is the full closed-loop robot. Every simulation repository is tagged by hardware version.
+
 ## Submodules
 
 This repository includes the following submodules:
